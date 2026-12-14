@@ -1,0 +1,17 @@
+row_id,disposition,reason,normalized_siret,establishment_status,vat_status
+R01,accept,ready,00000001800010,active,valid
+R02,accept,ready,00000001800028,active,valid
+R03,review,duplicate_establishment,00000001800010,active,valid
+R04,review,siret_format,2600013,,
+R05,review,siret_format,000000034000170,,
+R06,review,siret_checksum,00000004200011,,
+R07,review,siren_siret_mismatch,00000006700017,,
+R08,review,siren_checksum,00000006700017,,
+R09,review,missing_siret,,,
+R10,review,establishment_closed,00000002600013,closed,valid
+R11,review,vat_unavailable,00000003400017,active,unavailable
+R12,review,establishment_not_found,00000004200010,not_found,unchecked
+R13,review,vat_invalid,00000005900014,active,invalid
+R14,review,vat_missing,00000006700017,active,missing
+R15,review,vat_mismatch,00000007500010,active,unchecked
+R16,accept,ready,00000008300014,active,valid
